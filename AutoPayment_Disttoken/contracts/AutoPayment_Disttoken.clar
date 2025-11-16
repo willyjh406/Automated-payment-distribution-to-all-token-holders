@@ -117,7 +117,6 @@
     (ok new-dist-id)
   )
 )
-
 ;; Claim share from a distribution
 (define-public (claim-distribution (dist-id uint))
   (let
