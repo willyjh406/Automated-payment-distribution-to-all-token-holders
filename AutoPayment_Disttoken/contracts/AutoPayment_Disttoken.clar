@@ -155,7 +155,6 @@
     (ok true)
   )
 )
-
 ;; Deposit STX to contract for distributions
 (define-public (deposit-funds (amount uint))
   (stx-transfer? amount tx-sender (as-contract tx-sender))
