@@ -28,7 +28,6 @@
     timestamp: uint
   }
 )
-
 ;; Tracking claims per distribution per user
 (define-map user-claims 
   {distribution-id: uint, user: principal}
