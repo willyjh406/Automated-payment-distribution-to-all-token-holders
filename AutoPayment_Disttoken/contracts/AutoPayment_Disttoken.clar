@@ -77,7 +77,6 @@
     (ok (map-set token-balances account amount))
   )
 )
-
 ;; Transfer tokens between users
 (define-public (transfer (amount uint) (sender principal) (recipient principal))
   (let
