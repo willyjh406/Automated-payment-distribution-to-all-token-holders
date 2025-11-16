@@ -142,7 +142,6 @@
     (as-contract (stx-transfer? user-share tx-sender tx-sender))
   )
 )
-
 ;; Close a distribution (prevent further claims)
 (define-public (close-distribution (dist-id uint))
   (let
