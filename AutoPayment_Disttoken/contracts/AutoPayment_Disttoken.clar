@@ -70,7 +70,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize token balance for a user (for testing/demo purposes)
 (define-public (set-balance (account principal) (amount uint))
   (begin
